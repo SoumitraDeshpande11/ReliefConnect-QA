@@ -11,7 +11,7 @@ pipeline {
             steps {
                 sh 'rm -rf reports'
                 sh 'npm ci --prefix backend'
-                sh 'npm ci --prefix frontend'
+                sh 'npm ci --legacy-peer-deps --prefix frontend'
                 sh 'CI=false npm run build --prefix frontend'
                 sh 'npm ci --prefix scripts'
                 sh 'npm ci --prefix cypress-tests'

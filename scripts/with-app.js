@@ -34,7 +34,7 @@ async function waitFor(url) {
 async function main() {
   // 1. Install and build, only the first time
   for (const folder of [__dirname, BACKEND, FRONTEND]) {
-    if (!fs.existsSync(path.join(folder, 'node_modules'))) await run('npm ci', folder)
+    if (!fs.existsSync(path.join(folder, 'node_modules'))) await run('npm ci --legacy-peer-deps', folder)
   }
   if (!fs.existsSync(path.join(FRONTEND, 'build'))) await run('npm run build', FRONTEND, { CI: 'false' })
 
