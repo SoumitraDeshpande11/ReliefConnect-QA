@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="2.863" tests="1" failures="0">
+  <testsuite name="Root Suite" timestamp="2026-12-12T07:51:51" tests="0" file="cypress/e2e/filter-needs.cy.js" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="Relief needs page" timestamp="2026-12-12T07:51:51" tests="1" time="2.860" failures="0">
+    <testcase name="Relief needs page filters relief needs by type" time="2.810" classname="filters relief needs by type">
+    </testcase>
+  </testsuite>
+</testsuites>

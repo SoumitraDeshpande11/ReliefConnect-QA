@@ -1,0 +1,54 @@
+2026-12-12 07:51:30 INFO  TestListener - START TC01_loginWithValidCredentials
+2026-12-12 07:51:30 INFO  LoginPage - Open /login
+2026-12-12 07:51:30 INFO  LoginTest - Login page is open
+2026-12-12 07:51:31 INFO  LoginPage - Log in as rajesh@example.com
+2026-12-12 07:51:31 INFO  LoginTest - Volunteer lands on their own dashboard
+2026-12-12 07:51:32 INFO  TestListener - PASS  TC01_loginWithValidCredentials
+2026-12-12 07:51:32 INFO  TestListener - START TC02_loginWithInvalidCredentials
+2026-12-12 07:51:32 INFO  LoginPage - Open /login
+2026-12-12 07:51:32 INFO  LoginPage - Log in as rajesh@example.com
+2026-12-12 07:51:35 INFO  LoginTest - Wrong password is rejected and the user stays on the login page
+2026-12-12 07:51:35 WARN  LoginTest - DEF-01: the 'Invalid credentials' message disappears before the user can read it
+2026-12-12 07:51:35 INFO  TestListener - PASS  TC02_loginWithInvalidCredentials
+2026-12-12 07:51:35 INFO  TestListener - START TC03_registerNewUser
+2026-12-12 07:51:35 INFO  RegisterPage - Open /register
+2026-12-12 07:51:35 INFO  RegisterPage - Select role Volunteer
+2026-12-12 07:51:35 INFO  RegisterPage - Fill registration form for asha1797061895652@example.com
+2026-12-12 07:51:36 INFO  RegisterTest - Registration form is filled
+2026-12-12 07:51:37 INFO  RegisterTest - New user is registered and logged in
+2026-12-12 07:51:37 INFO  TestListener - PASS  TC03_registerNewUser
+2026-12-12 07:51:37 INFO  TestListener - START TC04_registrationFieldsChangeWithRole
+2026-12-12 07:51:37 INFO  RegisterPage - Open /register
+2026-12-12 07:51:37 INFO  RegisterPage - Select role NGO
+2026-12-12 07:51:38 INFO  RegisterTest - NGO sees Organization Name only
+2026-12-12 07:51:38 INFO  RegisterPage - Select role Donor
+2026-12-12 07:51:38 INFO  RegisterTest - Donor sees neither extra field
+2026-12-12 07:51:38 INFO  RegisterPage - Select role Volunteer
+2026-12-12 07:51:38 INFO  RegisterTest - Volunteer sees Skills only
+2026-12-12 07:51:38 INFO  TestListener - PASS  TC04_registrationFieldsChangeWithRole
+2026-12-12 07:51:39 INFO  TestListener - START TC05_protectedPageRedirectsToLogin
+2026-12-12 07:51:39 INFO  ProtectedPageTest - Open /dashboard without logging in
+2026-12-12 07:51:39 INFO  ProtectedPageTest - /dashboard redirects to the login page
+2026-12-12 07:51:39 INFO  ProtectedPageTest - Open /map without logging in
+2026-12-12 07:51:39 INFO  ProtectedPageTest - /map redirects to the login page
+2026-12-12 07:51:39 INFO  ProtectedPageTest - Open /needs without logging in
+2026-12-12 07:51:39 INFO  ProtectedPageTest - /needs redirects to the login page
+2026-12-12 07:51:39 INFO  ProtectedPageTest - Open /alerts without logging in
+2026-12-12 07:51:39 INFO  ProtectedPageTest - /alerts redirects to the login page
+2026-12-12 07:51:39 INFO  TestListener - PASS  TC05_protectedPageRedirectsToLogin
+2026-12-12 07:51:40 INFO  TestListener - START TC06_filterNeedsByType
+2026-12-12 07:51:40 INFO  LoginPage - Open /login
+2026-12-12 07:51:40 INFO  LoginPage - Log in as rajesh@example.com
+2026-12-12 07:51:40 INFO  DashboardPage - Open All Needs from the navigation bar
+2026-12-12 07:51:42 INFO  NeedsFilterTest - All 5 approved needs are listed
+2026-12-12 07:51:42 INFO  NeedsPage - Filter needs by type Food
+2026-12-12 07:51:42 INFO  NeedsFilterTest - Food filter shows only food needs
+2026-12-12 07:51:42 INFO  NeedsPage - Filter needs by type Medicine
+2026-12-12 07:51:42 INFO  NeedsFilterTest - Medicine filter shows only medicine needs
+2026-12-12 07:51:42 INFO  NeedsPage - Filter needs by type Shelter
+2026-12-12 07:51:42 INFO  NeedsFilterTest - Shelter filter shows only shelter needs
+2026-12-12 07:51:42 INFO  NeedsPage - Filter needs by type Clothing
+2026-12-12 07:51:43 INFO  NeedsFilterTest - A type with no approved needs shows the empty message
+2026-12-12 07:51:43 INFO  NeedsPage - Filter needs by type All Types
+2026-12-12 07:51:43 INFO  NeedsFilterTest - All Types brings the full list back
+2026-12-12 07:51:43 INFO  TestListener - PASS  TC06_filterNeedsByType

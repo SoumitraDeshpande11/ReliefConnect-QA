@@ -1,0 +1,50 @@
+{
+  "GET /api/users/me" : {
+    "transaction" : "GET /api/users/me",
+    "sampleCount" : 200,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 217.79999999999987,
+    "medianResTime" : 219.5,
+    "minResTime" : 1.0,
+    "maxResTime" : 237.0,
+    "pct1ResTime" : 228.9,
+    "pct2ResTime" : 233.89999999999998,
+    "pct3ResTime" : 235.0,
+    "throughput" : 13.990905911157748,
+    "receivedKBytesPerSec" : 6.871392969569779,
+    "sentKBytesPerSec" : 4.891351871283666
+  },
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 400,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 2674.102500000001,
+    "medianResTime" : 329.5,
+    "minResTime" : 1.0,
+    "maxResTime" : 9919.0,
+    "pct1ResTime" : 8085.9000000000015,
+    "pct2ResTime" : 9051.5,
+    "pct3ResTime" : 9822.49,
+    "throughput" : 27.061768486570596,
+    "receivedKBytesPerSec" : 14.268740274676949,
+    "sentKBytesPerSec" : 9.010723225762803
+  },
+  "POST /api/auth/register" : {
+    "transaction" : "POST /api/auth/register",
+    "sampleCount" : 200,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 5130.404999999998,
+    "medianResTime" : 5132.0,
+    "minResTime" : 422.0,
+    "maxResTime" : 9919.0,
+    "pct1ResTime" : 9049.0,
+    "pct2ResTime" : 9528.65,
+    "pct3ResTime" : 9894.78,
+    "throughput" : 13.532715339332837,
+    "receivedKBytesPerSec" : 7.624310677312403,
+    "sentKBytesPerSec" : 4.280778469449895
+  }
+}

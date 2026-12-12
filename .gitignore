@@ -30,3 +30,6 @@ yarn-error.log*
 
 # Testing
 coverage/
+selenium-tests/target/
+!reports/selenium/automation.log
+!reports/**/dist/

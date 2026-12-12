@@ -2,6 +2,36 @@
 
 A comprehensive MERN stack platform for coordinating disaster relief efforts, connecting volunteers, NGOs, donors, and administrators.
 
+## 🧪 Testing
+
+| What | Where |
+|---|---|
+| 6 critical scenarios, Selenium + Java + Page Object Model | [`selenium-tests/`](selenium-tests) |
+| 1 scenario, Cypress | [`cypress-tests/`](cypress-tests) |
+| 3 load tests, JMeter | [`jmeter-tests/`](jmeter-tests) |
+| Extent report, screenshots, log file, JMeter dashboards | [`reports/`](reports) |
+| Defect report | [`docs/Defect-Report.md`](docs/Defect-Report.md) |
+| Traceability matrix | [`docs/Traceability-Matrix.md`](docs/Traceability-Matrix.md) |
+| Full test report (PDF) | [`docs/Test-Report.pdf`](docs/Test-Report.pdf) |
+| Jenkins pipeline | [`Jenkinsfile`](Jenkinsfile) |
+
+**You need:** Node 20.19+, JDK 21, Maven, JMeter and Chrome. On a Mac: `brew install openjdk@21 maven jmeter`.
+MongoDB is not needed, the tests start a temporary one.
+
+```bash
+node scripts/with-app.js mvn -f selenium-tests/pom.xml test      # Selenium
+node scripts/with-app.js ./jmeter-tests/run.sh                   # JMeter
+
+npm ci --prefix cypress-tests                                    # Cypress, first time only
+node scripts/with-app.js npm test --prefix cypress-tests         # Cypress
+```
+
+`with-app.js` starts the app with fresh sample data, runs the command after it, then stops the app.
+To watch the browser while Selenium runs, add `-Dheadless=false` to the first command.
+
+**Jenkins:** install the HTML Publisher plugin, create a Pipeline job, choose "Pipeline script from SCM" and enter this repo's URL with branch `main`.
+If the Extent report looks plain inside Jenkins, run `System.setProperty("hudson.model.DirectoryBrowserSupport.CSP", "")` in Manage Jenkins > Script Console and build again.
+
 ## 📋 Features
 
 ### Core Functionality

@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="ReliefConnect Critical Scenarios">
+  <test name="Critical Scenarios">
+    <classes>
+      <class name="com.reliefconnect.tests.LoginTest"/>
+      <class name="com.reliefconnect.tests.RegisterTest"/>
+      <class name="com.reliefconnect.tests.ProtectedPageTest"/>
+      <class name="com.reliefconnect.tests.NeedsFilterTest"/>
+    </classes>
+  </test>
+</suite>
