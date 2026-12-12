@@ -34,7 +34,6 @@ public class LoginPage extends BasePage {
         return visible(HEADING).isDisplayed();
     }
 
-    /** Waits long enough for a person to read the message, then checks that it is still on screen. */
     public boolean isErrorReadable() {
         new Actions(driver).pause(Duration.ofSeconds(2)).perform();
         return isShown(ERROR);

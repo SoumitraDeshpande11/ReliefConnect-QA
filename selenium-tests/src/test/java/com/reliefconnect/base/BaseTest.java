@@ -13,7 +13,6 @@ import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Listeners;
 
-/** Gives every test its own browser and writes each step to both the log file and the Extent report. */
 @Listeners(TestListener.class)
 public abstract class BaseTest {
 
@@ -36,13 +35,11 @@ public abstract class BaseTest {
         return driver;
     }
 
-    /** Records a passed step with a screenshot. */
     protected void step(String message, String screenshotName) {
         log.info(message);
         record(Status.PASS, message, screenshotName);
     }
 
-    /** Records a known defect without hiding it: the test is marked Warning in the report. */
     protected void knownDefect(String message, String screenshotName) {
         log.warn(message);
         record(Status.WARNING, message, screenshotName);

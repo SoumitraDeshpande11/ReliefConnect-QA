@@ -5,7 +5,6 @@ import com.aventstack.extentreports.ExtentTest;
 import com.aventstack.extentreports.reporter.ExtentSparkReporter;
 import com.aventstack.extentreports.reporter.configuration.Theme;
 
-/** Builds the Extent HTML report and remembers which test is running now. */
 public final class ExtentManager {
 
     public static final String REPORT_DIR = "../reports/selenium/";

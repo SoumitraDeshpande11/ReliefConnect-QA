@@ -11,7 +11,6 @@ import org.testng.ITestContext;
 import org.testng.ITestListener;
 import org.testng.ITestResult;
 
-/** Connects TestNG to the Extent report and takes a screenshot whenever a test fails. */
 public class TestListener implements ITestListener {
 
     private static final Logger LOG = LogManager.getLogger(TestListener.class);

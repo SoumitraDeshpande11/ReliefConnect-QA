@@ -18,7 +18,6 @@ public class DashboardPage extends BasePage {
         return visible(HEADING).getText();
     }
 
-    /** Name and role shown in the navigation bar, e.g. "Rajesh Kumar (volunteer)". */
     public String loggedInUser() {
         return visible(USER_INFO).getText();
     }

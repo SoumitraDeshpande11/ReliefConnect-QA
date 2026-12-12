@@ -5,7 +5,6 @@ import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
 
-/** Creates the Chrome browser. Selenium Manager finds or downloads the matching driver. */
 public final class DriverFactory {
 
     private DriverFactory() {
@@ -17,7 +16,6 @@ public final class DriverFactory {
         if (Boolean.parseBoolean(Config.get("headless"))) {
             options.addArguments("--headless=new");
         }
-        // Stops Chrome's "save password" and "leaked password" popups from covering the page
         options.setExperimentalOption("prefs", Map.of(
                 "credentials_enable_service", false,
                 "profile.password_manager_leak_detection", false));

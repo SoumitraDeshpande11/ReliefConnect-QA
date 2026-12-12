@@ -22,7 +22,6 @@ public class NeedsPage extends BasePage {
         new Select(visible(TYPE_FILTER)).selectByVisibleText(type);
     }
 
-    /** Type written on each need card on screen, e.g. ["food", "shelter"]. */
     public List<String> shownTypes() {
         visible(TYPE_FILTER);
         List<String> types = new ArrayList<>();

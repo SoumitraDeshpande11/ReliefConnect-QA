@@ -4,7 +4,6 @@ import java.io.IOException;
 import java.io.InputStream;
 import java.util.Properties;
 
-/** Reads config.properties. Any value can be overridden on the command line, e.g. -Dheadless=false. */
 public final class Config {
 
     private static final Properties PROPERTIES = new Properties();

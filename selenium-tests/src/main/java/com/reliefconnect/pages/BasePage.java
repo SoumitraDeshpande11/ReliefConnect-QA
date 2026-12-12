@@ -10,7 +10,6 @@ import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
-/** Actions shared by every page. All waiting is explicit and happens here. */
 public abstract class BasePage {
 
     protected final Logger log = LogManager.getLogger(getClass());
@@ -41,7 +40,6 @@ public abstract class BasePage {
         wait.until(ExpectedConditions.elementToBeClickable(locator)).click();
     }
 
-    /** The app removes hidden fields from the page completely, so "on the page" means "visible". */
     protected boolean isShown(By locator) {
         return !driver.findElements(locator).isEmpty();
     }

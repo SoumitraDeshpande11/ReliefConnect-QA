@@ -2,7 +2,6 @@ pipeline {
     agent any
 
     environment {
-        // On a Mac, Jenkins does not see Homebrew tools by default
         PATH = "/opt/homebrew/bin:/usr/local/bin:${env.PATH}"
     }
 

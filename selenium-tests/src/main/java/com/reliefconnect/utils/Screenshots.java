@@ -7,13 +7,11 @@ import org.openqa.selenium.OutputType;
 import org.openqa.selenium.TakesScreenshot;
 import org.openqa.selenium.WebDriver;
 
-/** Saves browser screenshots next to the Extent report. */
 public final class Screenshots {
 
     private Screenshots() {
     }
 
-    /** Returns the path relative to the report, so the images still load when the folder is moved. */
     public static String capture(WebDriver driver, String name) {
         String relativePath = "screenshots/" + name + ".png";
         Path file = Path.of(ExtentManager.REPORT_DIR, relativePath);
